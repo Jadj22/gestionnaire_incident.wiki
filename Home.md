@@ -1,10 +1,8 @@
----
-
 ### 📌 **Étapes pour ajouter le Wiki sur GitHub**  
-1. **Accède au dépôt** : [[Jadj22/gestionnaire_incident](https://github.com/Jadj22/gestionnaire_incident.git)](https://github.com/Jadj22/gestionnaire_incident.git)  
-2. **Va dans l’onglet "Wiki"**  
-3. **Clique sur "Créer la première page"**  
-4. **Copie-colle le contenu ci-dessous**  
+1. **Accéder au dépôt** : [[Jadj22/gestionnaire_incident](https://github.com/Jadj22/gestionnaire_incident.git)](https://github.com/Jadj22/gestionnaire_incident.git)  
+2. **Aller dans l’onglet "Wiki"**  
+3. **Cliquer sur "Créer la première page"**  
+4. **Copier-coller le contenu ci-dessous**  
 
 ---
 
@@ -12,7 +10,7 @@
 
 ```markdown
 # Gestionnaire d'Incidents 🚀  
-Bienvenue sur le Wiki du projet **Gestionnaire d'Incidents**. Ce projet développé avec **Flask** permet de gérer et suivre des incidents signalés.  
+Bienvenue sur le Wiki du projet **Gestionnaire d'Incidents**. Ce projet, développé avec **Flask**, permet de gérer et suivre des incidents signalés.  
 
 ## 📌 Objectif  
 L’application permet de :  
@@ -112,20 +110,20 @@ Une fois l’application installée, voici comment l’utiliser :
 ```bash
 flask run
 ```
-Accède à l’application sur **http://127.0.0.1:5000/**  
+Accéder à l’application sur **http://127.0.0.1:5000/**  
 
 ## 2️⃣ Créer un incident  
-- Remplis le formulaire de déclaration d’incident  
-- Sélectionne un niveau de priorité  
-- Clique sur "Envoyer"  
+- Remplir le formulaire de déclaration d’incident  
+- Sélectionner un niveau de priorité  
+- Cliquer sur "Envoyer"  
 
 ## 3️⃣ Modifier un incident  
-- Accède à la liste des incidents  
-- Clique sur "Modifier" pour mettre à jour le statut  
+- Accéder à la liste des incidents  
+- Cliquer sur "Modifier" pour mettre à jour le statut  
 
 ## 4️⃣ Supprimer un incident  
-- Sélectionne l’incident à supprimer  
-- Clique sur "Supprimer"  
+- Sélectionner l’incident à supprimer  
+- Cliquer sur "Supprimer"  
 ```
 
 ---
@@ -138,11 +136,11 @@ Accède à l’application sur **http://127.0.0.1:5000/**
 ## 🔹 Liste des endpoints  
 | Méthode | Endpoint          | Description |
 |---------|------------------|-------------|
-| `GET`   | `/incidents`      | Récupère tous les incidents |
-| `POST`  | `/incidents`      | Crée un nouvel incident |
-| `GET`   | `/incidents/{id}` | Récupère un incident par ID |
-| `PUT`   | `/incidents/{id}` | Met à jour un incident |
-| `DELETE`| `/incidents/{id}` | Supprime un incident |
+| `GET`   | `/incidents`      | Récupérer tous les incidents |
+| `POST`  | `/incidents`      | Créer un nouvel incident |
+| `GET`   | `/incidents/{id}` | Récupérer un incident par ID |
+| `PUT`   | `/incidents/{id}` | Mettre à jour un incident |
+| `DELETE`| `/incidents/{id}` | Supprimer un incident |
 
 ## 📌 Exemple de requête  
 Créer un incident avec **Postman** ou **cURL** :  
@@ -182,5 +180,3 @@ curl -X POST http://127.0.0.1:5000/incidents \
 ✅ Tester le code avant soumission  
 
 Merci pour votre contribution ! 🚀  
-```
-
