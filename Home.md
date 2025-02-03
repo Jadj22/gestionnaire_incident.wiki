@@ -31,11 +31,11 @@ L’application permet de :
 
 ## 🛠 Technologies utilisées  
 Le projet utilise les technologies suivantes :  
-- **Flask** : Framework web  
-- **Flask-SQLAlchemy** : ORM pour gérer la base de données  
-- **psycopg2-binary** : Connecteur PostgreSQL  
-- **python-dotenv** : Gestion des variables d’environnement  
-- **Werkzeug** : Sécurisation des mots de passe  
+- Flask : Framework web  
+- Flask-SQLAlchemy : ORM pour gérer la base de données  
+- psycopg2-binary : Connecteur PostgreSQL  
+- python-dotenv : Gestion des variables d’environnement  
+- Werkzeug : Sécurisation des mots de passe  
 
 ---
 
@@ -47,7 +47,7 @@ Le projet utilise les technologies suivantes :
 
 ---
 
-### 📝 **Wiki : Page Installation (`Installation.md`)**  
+### 📝 Wiki : Page Installation (`Installation.md`)
 
 ```markdown
 # Installation 🔧  
@@ -101,7 +101,7 @@ L’application est maintenant accessible sur **http://127.0.0.1:5000/ 🎉
 
 ### 📝 **Wiki : Page Utilisation (`Utilisation.md`)**  
 
-```markdown
+
 # Utilisation 🖥  
 
 Une fois l’application installée, voici comment l’utiliser :  
@@ -155,7 +155,7 @@ curl -X POST http://127.0.0.1:5000/incidents \
 
 ### 📝 **Wiki : Contribution (`Contribution.md`)**  
 
-```markdown
+
 # Contribution 🤝  
 
 ## 💡 Comment contribuer ?  
