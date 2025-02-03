@@ -54,8 +54,8 @@ Le projet utilise les technologies suivantes :
 
 ## 1️⃣ Prérequis  
 Avant de commencer, assure-toi d’avoir :  
-- **Python 3.x** installé  
-- **PostgreSQL** configuré  
+- Python 3.x installé  
+- PostgreSQL configuré  
 
 ## 2️⃣ Cloner le dépôt  
 ```bash
@@ -84,7 +84,7 @@ pip install -r requirements.txt
 ```
 
 ## 6️⃣ Configurer la base de données  
-Crée un fichier **.env** avec les informations suivantes :  
+Crée un fichier .env avec les informations suivantes :  
 ```ini
 DATABASE_URL=postgresql://username:password@localhost:5432/gestion_incidents
 SECRET_KEY=your_secret_key
@@ -94,7 +94,7 @@ SECRET_KEY=your_secret_key
 ```bash
 flask run
 ```
-L’application est maintenant accessible sur **http://127.0.0.1:5000/** 🎉  
+L’application est maintenant accessible sur **http://127.0.0.1:5000/ 🎉  
 ```
 
 ---
