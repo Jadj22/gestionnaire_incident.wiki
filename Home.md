@@ -184,9 +184,3 @@ curl -X POST http://127.0.0.1:5000/incidents \
 Merci pour votre contribution ! 🚀  
 ```
 
----
-
-### 🎯 **Prochaine étape**  
-Tu peux maintenant **ajouter ces pages** dans l’onglet **Wiki** de ton dépôt GitHub.  
-
-Besoin d’aide pour **améliorer la documentation** ou **ajouter une fonctionnalité** ? Dis-moi ! 😊
